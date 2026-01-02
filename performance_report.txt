@@ -1,0 +1,7 @@
+Real-Time Object Detection Performance Report
+---------------------------------------------
+Input Source: C:\Users\govar\OneDrive\Desktop\Real-Time_Object_Detection Pipeline\sample_objects.mp4
+Total Frames Processed: 220
+Total Detections: 221
+Average Confidence Score: 0.845
+Average FPS: 7.04

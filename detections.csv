@@ -1,0 +1,222 @@
+timestamp,object,confidence,source
+2026-01-02 11:04:00,person,0.884,sample_objects.mp4
+2026-01-02 11:04:00,person,0.882,sample_objects.mp4
+2026-01-02 11:04:01,person,0.883,sample_objects.mp4
+2026-01-02 11:04:01,person,0.883,sample_objects.mp4
+2026-01-02 11:04:02,person,0.883,sample_objects.mp4
+2026-01-02 11:04:03,person,0.883,sample_objects.mp4
+2026-01-02 11:04:03,person,0.883,sample_objects.mp4
+2026-01-02 11:04:03,person,0.883,sample_objects.mp4
+2026-01-02 11:04:03,person,0.883,sample_objects.mp4
+2026-01-02 11:04:04,person,0.883,sample_objects.mp4
+2026-01-02 11:04:04,person,0.883,sample_objects.mp4
+2026-01-02 11:04:04,person,0.883,sample_objects.mp4
+2026-01-02 11:04:04,person,0.883,sample_objects.mp4
+2026-01-02 11:04:05,person,0.883,sample_objects.mp4
+2026-01-02 11:04:05,person,0.883,sample_objects.mp4
+2026-01-02 11:04:05,person,0.883,sample_objects.mp4
+2026-01-02 11:04:05,person,0.883,sample_objects.mp4
+2026-01-02 11:04:05,person,0.883,sample_objects.mp4
+2026-01-02 11:04:06,person,0.883,sample_objects.mp4
+2026-01-02 11:04:06,person,0.883,sample_objects.mp4
+2026-01-02 11:04:06,motorcycle,0.89,sample_objects.mp4
+2026-01-02 11:04:06,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:06,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:07,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:07,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:07,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:07,motorcycle,0.897,sample_objects.mp4
+2026-01-02 11:04:07,motorcycle,0.899,sample_objects.mp4
+2026-01-02 11:04:07,motorcycle,0.9,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.897,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.899,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.899,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.898,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.9,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.9,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.899,sample_objects.mp4
+2026-01-02 11:04:08,motorcycle,0.898,sample_objects.mp4
+2026-01-02 11:04:09,motorcycle,0.9,sample_objects.mp4
+2026-01-02 11:04:09,person,0.883,sample_objects.mp4
+2026-01-02 11:04:09,person,0.882,sample_objects.mp4
+2026-01-02 11:04:09,person,0.883,sample_objects.mp4
+2026-01-02 11:04:09,person,0.881,sample_objects.mp4
+2026-01-02 11:04:09,person,0.882,sample_objects.mp4
+2026-01-02 11:04:09,person,0.882,sample_objects.mp4
+2026-01-02 11:04:09,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:10,person,0.882,sample_objects.mp4
+2026-01-02 11:04:11,person,0.882,sample_objects.mp4
+2026-01-02 11:04:11,person,0.882,sample_objects.mp4
+2026-01-02 11:04:11,person,0.882,sample_objects.mp4
+2026-01-02 11:04:11,person,0.882,sample_objects.mp4
+2026-01-02 11:04:11,person,0.882,sample_objects.mp4
+2026-01-02 11:04:11,car,0.905,sample_objects.mp4
+2026-01-02 11:04:11,car,0.908,sample_objects.mp4
+2026-01-02 11:04:11,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.909,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.908,sample_objects.mp4
+2026-01-02 11:04:12,car,0.909,sample_objects.mp4
+2026-01-02 11:04:13,car,0.908,sample_objects.mp4
+2026-01-02 11:04:13,car,0.908,sample_objects.mp4
+2026-01-02 11:04:13,car,0.908,sample_objects.mp4
+2026-01-02 11:04:13,car,0.909,sample_objects.mp4
+2026-01-02 11:04:13,car,0.908,sample_objects.mp4
+2026-01-02 11:04:13,car,0.908,sample_objects.mp4
+2026-01-02 11:04:13,car,0.908,sample_objects.mp4
+2026-01-02 11:04:13,car,0.909,sample_objects.mp4
+2026-01-02 11:04:14,car,0.908,sample_objects.mp4
+2026-01-02 11:04:14,car,0.908,sample_objects.mp4
+2026-01-02 11:04:14,car,0.908,sample_objects.mp4
+2026-01-02 11:04:14,car,0.909,sample_objects.mp4
+2026-01-02 11:04:14,motorcycle,0.887,sample_objects.mp4
+2026-01-02 11:04:14,motorcycle,0.891,sample_objects.mp4
+2026-01-02 11:04:14,motorcycle,0.894,sample_objects.mp4
+2026-01-02 11:04:14,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:14,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.895,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:15,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.892,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:16,motorcycle,0.893,sample_objects.mp4
+2026-01-02 11:04:16,dog,0.367,sample_objects.mp4
+2026-01-02 11:04:17,dog,0.264,sample_objects.mp4
+2026-01-02 11:04:17,dog,0.259,sample_objects.mp4
+2026-01-02 11:04:17,cow,0.255,sample_objects.mp4
+2026-01-02 11:04:17,dog,0.252,sample_objects.mp4
+2026-01-02 11:04:17,dog,0.253,sample_objects.mp4
+2026-01-02 11:04:19,cat,0.878,sample_objects.mp4
+2026-01-02 11:04:19,cat,0.883,sample_objects.mp4
+2026-01-02 11:04:19,cat,0.88,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.884,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.886,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.887,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:20,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.886,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.887,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.886,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.887,sample_objects.mp4
+2026-01-02 11:04:21,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:22,cat,0.885,sample_objects.mp4
+2026-01-02 11:04:22,cat,0.886,sample_objects.mp4
+2026-01-02 11:04:22,cat,0.887,sample_objects.mp4
+2026-01-02 11:04:22,airplane,0.838,sample_objects.mp4
+2026-01-02 11:04:22,airplane,0.845,sample_objects.mp4
+2026-01-02 11:04:22,airplane,0.844,sample_objects.mp4
+2026-01-02 11:04:22,airplane,0.843,sample_objects.mp4
+2026-01-02 11:04:22,airplane,0.845,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.844,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.844,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.843,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.845,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.844,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.844,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.843,sample_objects.mp4
+2026-01-02 11:04:23,airplane,0.845,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.844,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.839,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:24,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:25,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:25,airplane,0.84,sample_objects.mp4
+2026-01-02 11:04:25,fire hydrant,0.93,sample_objects.mp4
+2026-01-02 11:04:25,fire hydrant,0.923,sample_objects.mp4
+2026-01-02 11:04:25,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:25,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:25,fire hydrant,0.918,sample_objects.mp4
+2026-01-02 11:04:25,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.918,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.92,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.918,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:26,fire hydrant,0.92,sample_objects.mp4
+2026-01-02 11:04:27,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:27,fire hydrant,0.918,sample_objects.mp4
+2026-01-02 11:04:27,fire hydrant,0.919,sample_objects.mp4
+2026-01-02 11:04:27,traffic light,0.855,sample_objects.mp4
+2026-01-02 11:04:27,traffic light,0.835,sample_objects.mp4
+2026-01-02 11:04:27,traffic light,0.824,sample_objects.mp4
+2026-01-02 11:04:27,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:27,traffic light,0.822,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.83,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.823,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.83,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.823,sample_objects.mp4
+2026-01-02 11:04:28,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:29,traffic light,0.83,sample_objects.mp4
+2026-01-02 11:04:29,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:29,traffic light,0.823,sample_objects.mp4
+2026-01-02 11:04:29,traffic light,0.825,sample_objects.mp4
+2026-01-02 11:04:29,traffic light,0.83,sample_objects.mp4
+2026-01-02 11:04:29,bird,0.873,sample_objects.mp4
+2026-01-02 11:04:29,sports ball,0.595,sample_objects.mp4
+2026-01-02 11:04:29,bird,0.877,sample_objects.mp4
+2026-01-02 11:04:29,sports ball,0.654,sample_objects.mp4
+2026-01-02 11:04:29,bird,0.879,sample_objects.mp4
+2026-01-02 11:04:29,sports ball,0.63,sample_objects.mp4
+2026-01-02 11:04:29,bird,0.875,sample_objects.mp4
+2026-01-02 11:04:29,sports ball,0.618,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.874,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.616,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.874,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.611,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.876,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.615,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.876,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.615,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.873,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.613,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.874,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.611,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.876,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.615,sample_objects.mp4
+2026-01-02 11:04:30,bird,0.876,sample_objects.mp4
+2026-01-02 11:04:30,sports ball,0.615,sample_objects.mp4
+2026-01-02 11:04:31,bird,0.873,sample_objects.mp4
+2026-01-02 11:04:31,sports ball,0.613,sample_objects.mp4
+2026-01-02 11:04:31,bird,0.874,sample_objects.mp4
+2026-01-02 11:04:31,sports ball,0.611,sample_objects.mp4
+2026-01-02 11:04:31,bird,0.876,sample_objects.mp4
+2026-01-02 11:04:31,sports ball,0.615,sample_objects.mp4
+2026-01-02 11:04:31,bird,0.876,sample_objects.mp4
+2026-01-02 11:04:31,sports ball,0.615,sample_objects.mp4
